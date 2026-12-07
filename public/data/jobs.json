@@ -1,6 +1,1990 @@
 {
- "updatedAt": "2026-12-07T09:54:02.508Z",
+ "updatedAt": "2026-12-07T16:25:38.146Z",
  "jobs": [
+  {
+   "id": "2612760d07da2463",
+   "source": "arbeitnow",
+   "title": "IT-Servicetechniker Systemadministrator (m/w/d)",
+   "company": "ATIS systems GmbH",
+   "location": "Bad Homburg",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T15:01:15.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/atis-systems-gmbh/it-servicetechniker-systemadministrator-bad-homburg-490847",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "ae0f2efb1d5c77c1",
+   "source": "arbeitnow",
+   "title": "Werkstudent (m/w/d) RPA-Automatisierung im Marketing | Teilzeit | Remote oder Hybrid",
+   "company": "DIU MarTech Solutions GmbH",
+   "location": "Hamburg",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T15:01:15.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/diu-martech-solutions-gmbh/werkstudent-rpa-automatisierung-im-marketing-teilzeit-remote-oder-hybrid-hamburg-323852",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "bcf4e9e043225062",
+   "source": "arbeitnow",
+   "title": "Gründer:in im Inkubator für Klima und Gemeinwohl",
+   "company": "WE venture",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T15:01:14.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/we-venture/grunderin-im-inkubator-fur-klima-und-gemeinwohl-berlin-296089",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "2fee7b28b8bb8879",
+   "source": "arbeitnow",
+   "title": "Werkstudent Social Media (m/w/d)",
+   "company": "ZweiDigital GmbH",
+   "location": "Frankfurt am Main",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:47:35.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/zweidigital-gmbh/werkstudent-social-media-frankfurt-am-main-435534",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "0e9a73b0ad6a5993",
+   "source": "arbeitnow",
+   "title": "(Senior) E-Commerce Content & Merchandising Manager (m/w/d)",
+   "company": "yfood Labs GmbH",
+   "location": "Munich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:47:35.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/yfood-labs-gmbh/senior-e-commerce-content-merchandising-manager-munich-413359",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "5f6176a77f151dd8",
+   "source": "arbeitnow",
+   "title": "Senior Performance Manager SEA (m/w/d)",
+   "company": "yfood Labs GmbH",
+   "location": "Munich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "media",
+   "salary": null,
+   "postedAt": "2026-12-07T14:47:35.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/yfood-labs-gmbh/senior-performance-manager-sea-munich-264688",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "5e13b3a1086a592d",
+   "source": "arbeitnow",
+   "title": "Werkstudent:in Recruiting (m/w/d)",
+   "company": "Aclue GmbH",
+   "location": "Hamburg",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:31:06.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/aclue-gmbh/werkstudentin-recruiting-hamburg-396557",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "2fcfb9478dbbd74a",
+   "source": "arbeitnow",
+   "title": "Architekt als Projektleiter (m/w/d)",
+   "company": "GFP Real Estate Concepts GmbH",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": false,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:31:06.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/gfp-real-estate-concepts-gmbh/architekt-als-projektleiter-berlin-225168",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "3132287b9167f494",
+   "source": "arbeitnow",
+   "title": "Freelancer als Kundenberater (m/w/d) EU & NON EU gesucht - 100 % Remote",
+   "company": "hey contact heroes GmbH",
+   "location": "Hamburg",
+   "region": "dach",
+   "remote": true,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:31:06.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/hey-contact-heroes-gmbh/freelancer-als-kundenberater-eu-non-eu-gesucht-100-remote-hamburg-491312",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "cc2b59b27fc2e65f",
+   "source": "arbeitnow",
+   "title": "Founding Customer Success Manager (m/w/d), Retention & Growth",
+   "company": "MAIA",
+   "location": "Leipzig",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:31:06.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/maia/founding-customer-success-manager-retention-growth-leipzig-50880",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "426188555143eb9d",
+   "source": "arbeitnow",
+   "title": "System Owner Applikationsbetrieb",
+   "company": "Coopers Group AG",
+   "location": "Zürich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:31:06.000Z",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/system-owner-applikationsbetrieb-zurich-2532",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "3e2d7d50c1954843",
+   "source": "arbeitnow",
+   "title": "Lead Frontend Developer (m/f/d)",
+   "company": "Quantum-Systems GmbH",
+   "location": "Rostock",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:20:09.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/lead-frontend-developer-rostock-80072",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "3deeff2848abf55c",
+   "source": "arbeitnow",
+   "title": "Mechanikentwickler Tool- und Handhabungssysteme (m/w/d)",
+   "company": "cigus GmbH",
+   "location": "Oberkochen",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:20:09.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/mechanikentwickler-tool-und-handhabungssysteme-oberkochen-275009",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "818d080f6c464338",
+   "source": "arbeitnow",
+   "title": "Chief of Staff & Operations @ AI Legal Tech (m/f/d)",
+   "company": "Polara",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:17:47.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/polara/chief-of-staff-operations-at-ai-legal-tech-berlin-465931",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "eedcd208f794275a",
+   "source": "arbeitnow",
+   "title": "Werkstudent*in Social Media Account Management (m/w/d)",
+   "company": "Storymachine GmbH",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:01:02.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/storymachine-gmbh/werkstudentin-social-media-account-management-berlin-485559",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "471bea468a345e7c",
+   "source": "arbeitnow",
+   "title": "Founding Engineer @ AI Legal Tech (m/f/d)",
+   "company": "Polara",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:01:01.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/polara/founding-engineer-at-ai-legal-tech-berlin-327121",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "4b7630b747e2e3ca",
+   "source": "arbeitnow",
+   "title": "Senior Social Media Consultant (m/w/d)",
+   "company": "Storymachine GmbH",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:01:01.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/storymachine-gmbh/senior-social-media-consultant-berlin-177879",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "37eb94e19f0a97cc",
+   "source": "arbeitnow",
+   "title": "Spezialist (gn) Business Intelligence & KI",
+   "company": "OST BAU; Osterburger Straßen-,Tief- und Hochbau GmbH",
+   "location": "Reinsdorf",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:01:01.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/ost-bau-osterburger-strassen-tief-und-hochbau-gmbh/spezialist-gn-business-intelligence-ki-reinsdorf-357183",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "1aa1217b0f925a1c",
+   "source": "arbeitnow",
+   "title": "Spezialist (gn) Business Intelligence & KI",
+   "company": "OST BAU; Osterburger Straßen-,Tief- und Hochbau GmbH",
+   "location": "Magdeburg",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:01:01.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/ost-bau-osterburger-strassen-tief-und-hochbau-gmbh/spezialist-gn-business-intelligence-ki-magdeburg-448445",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "aef8835c1a96569a",
+   "source": "arbeitnow",
+   "title": "AI & Digital Operations Intern (f/m/d) - voluntary internship, up to 3 months",
+   "company": "Millibar Technologies",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:01:01.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/ai-digital-operations-intern-voluntary-internship-up-to-3-months-berlin-363480",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "fc7bd4925cfedb21",
+   "source": "arbeitnow",
+   "title": "Werkstudent Online Events & Support - remote (m/w/d)",
+   "company": "meetyoo conferencing GmbH",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:01:01.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/meetyoo-conferencing-gmbh/werkstudent-online-events-support-remote-berlin-104100",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "3cad6a073a4e0776",
+   "source": "arbeitnow",
+   "title": "Social Media Intern (f/m/d) - voluntary internship, up to 3 months",
+   "company": "Millibar Technologies",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:01:01.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/millibar-technologies/social-media-intern-voluntary-internship-up-to-3-months-berlin-268790",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "c5774296bbfec21a",
+   "source": "arbeitnow",
+   "title": "Content Creator Video | Reel | Bild (m/w/d) für Food | Lifestyle | Fashion (Teilzeit, Nebenjob)",
+   "company": "CUPS and CUBES",
+   "location": "Munich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T14:01:00.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/cups-and-cubes/content-creator-video-reel-bild-fur-food-lifestyle-fashion-teilzeit-nebenjob-munich-461621",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "7c37f5faa92bc41c",
+   "source": "arbeitnow",
+   "title": "HR & Administration Specialist （m/w/d)",
+   "company": "Miniso Winky Germany GmbH",
+   "location": "Düsseldorf",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:30:53.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/miniso-winky-germany-gmbh/hr-administration-specialist-dusseldorf-407524",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "f79490427f472744",
+   "source": "arbeitnow",
+   "title": "Berater im Spezialbereich für gewerbliche Immobilienfinanzierungen (m/w/d)",
+   "company": "Sparkasse Karlsruhe",
+   "location": "Karlsruhe",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:30:53.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/sparkasse-karlsruhe/berater-im-spezialbereich-fur-gewerbliche-immobilienfinanzierungen-karlsruhe-108757",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "acbcaac7989a1357",
+   "source": "arbeitnow",
+   "title": "Senior Requirements Engineer",
+   "company": "Coopers Group AG",
+   "location": "Lucerne",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:30:53.000Z",
+   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-requirements-engineer-lucerne-366095",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "d8ef5c825ac5521f",
+   "source": "arbeitnow",
+   "title": "(Senior) Privatkundenberater (m/w/d) mit Entwicklungsperspektive",
+   "company": "OPUS ONE Recruitment GmbH",
+   "location": "Munich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:30:52.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/senior-privatkundenberater-mit-entwicklungsperspektive-munich-191161",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "7248b6a0688be340",
+   "source": "arbeitnow",
+   "title": "Business Analyst (Insurance) - Contract Role",
+   "company": "Project Blackbook",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:30:52.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/project-blackbook/business-analyst-insurance-contract-role-london-239643",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "d267cb22a4945326",
+   "source": "arbeitnow",
+   "title": "Java &amp; Python &amp; Edgecomputing/embedded Engineer im Bahnumfeld (76084)",
+   "company": "IQ Plus AG",
+   "location": "Winterthur",
+   "region": "other",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:30:52.000Z",
+   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/java-amp-python-amp-edgecomputing-embedded-engineer-im-bahnumfeld-76084-winterthur-3373",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "fb000794d4b38b81",
+   "source": "arbeitnow",
+   "title": "Französischsprachiger Kundenservice-Mitarbeiter (m/w/d)",
+   "company": "INAIA GmbH",
+   "location": "Frankfurt am Main",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:01:00.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/inaia-gmbh/franzosischsprachiger-kundenservice-mitarbeiter-frankfurt-am-main-147239",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "3918605ba188b397",
+   "source": "arbeitnow",
+   "title": "Digital Analytics Consultant (m/w/d)",
+   "company": "Nayoki Performance GmbH",
+   "location": "Munich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:01:00.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/nayoki-performance-gmbh/digital-analytics-consultant-munich-237088",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "e3d6baf6d9805104",
+   "source": "arbeitnow",
+   "title": "(Junior) Mitarbeiter Verwahrstelle Immobilienfonds (m/w/d)",
+   "company": "OPUS ONE Recruitment GmbH",
+   "location": "Munich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:01:00.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/junior-mitarbeiter-verwahrstelle-immobilienfonds-munich-184314",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "1c2be89a549525b3",
+   "source": "arbeitnow",
+   "title": "Spezialist Wertpapierabwicklung (m/w/d)",
+   "company": "OPUS ONE Recruitment GmbH",
+   "location": "Munich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:00:59.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/opus-one-recruitment-gmbh/spezialist-wertpapierabwicklung-munich-125166",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "1cad036d32e0fe8c",
+   "source": "arbeitnow",
+   "title": "ML Research Engineer (Audio)",
+   "company": "ai-coustics",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:00:57.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/ai-coustics/ml-research-engineer-audio-berlin-186673",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "ece1794ab75ad2a8",
+   "source": "arbeitnow",
+   "title": "Geschäftsleiter:in 70–100 %",
+   "company": "e-selection AG",
+   "location": "Zürich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T13:00:57.000Z",
+   "url": "https://www.arbeitnow.ch/jobs/companies/e-selection-ag/geschaftsleiterin-70-100-zurich-60703",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "ee6eebb56e7e8ea6",
+   "source": "arbeitnow",
+   "title": "Senior Technical Implementation Consultant",
+   "company": "Alloy",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:55:19.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/alloy/senior-technical-implementation-consultant-london-8845",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "4d92c0d1cb9a0689",
+   "source": "arbeitnow",
+   "title": "Account Executive (French and English)",
+   "company": "Sevenroomsuk",
+   "location": "Lyon",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:55:19.000Z",
+   "url": "https://www.arbeitnow.fr/jobs/companies/sevenroomsuk/account-executive-french-and-english-lyon-305894",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "33fd653a3f220201",
+   "source": "arbeitnow",
+   "title": "Senior Product Manager - NaturalMotion",
+   "company": "Zyngacareers",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:55:16.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/senior-product-manager-naturalmotion-london-284680",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "3ef7f02d57492030",
+   "source": "arbeitnow",
+   "title": "Senior Producer - Unannounced Project - Natural Motion",
+   "company": "Zyngacareers",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:55:16.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zyngacareers/senior-producer-unannounced-project-natural-motion-london-256565",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "bfdb7dc255976cf2",
+   "source": "arbeitnow",
+   "title": "Account Executive | SMB | French Market (Paris)",
+   "company": "Lexroom",
+   "location": "Paris",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:40:13.000Z",
+   "url": "https://www.arbeitnow.fr/jobs/companies/lexroom/account-executive-smb-french-market-paris-43976",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "17486c35fab2ec21",
+   "source": "jobicy",
+   "title": "Relationship Manager - London",
+   "company": "Allica Bank",
+   "location": "UK",
+   "region": "europe",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:32:29.000Z",
+   "url": "https://jobicy.com/jobs/167904-relationship-manager-london",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "173cf5956d310b2c",
+   "source": "jobicy",
+   "title": "Senior Business Development Manager",
+   "company": "Allica Bank",
+   "location": "UK",
+   "region": "europe",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:31:54.000Z",
+   "url": "https://jobicy.com/jobs/167898-senior-business-development-manager",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "c991eddf109a1647",
+   "source": "jobicy",
+   "title": "Field Sales Representative - Doncaster",
+   "company": "Teya",
+   "location": "UK",
+   "region": "europe",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": "30.000–54.000 GBP",
+   "postedAt": "2026-12-07T12:31:19.000Z",
+   "url": "https://jobicy.com/jobs/167894-field-sales-representative-doncaster",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "2dfdfe22aef5467f",
+   "source": "arbeitnow",
+   "title": "Cluster Hotel Information Technology Specialist (m/w/d)",
+   "company": "Radisson Hotel Group",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:31:15.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/radisson-hotel-group/cluster-hotel-information-technology-specialist-berlin-203732",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "48475421211e9878",
+   "source": "arbeitnow",
+   "title": "Kubernetes Platform Engineer (all genders)",
+   "company": "NFON",
+   "location": "Bremen",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:31:15.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/nfon/kubernetes-platform-engineer-all-genders-bremen-371528",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "19645b22530f08b6",
+   "source": "arbeitnow",
+   "title": "Performance Marketing Manager (m/w/d) für B2B",
+   "company": "ZweiDigital GmbH",
+   "location": "Frankfurt am Main",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "media",
+   "salary": null,
+   "postedAt": "2026-12-07T12:31:15.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/zweidigital-gmbh/performance-marketing-manager-fur-b2b-frankfurt-am-main-202243",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "b9176bc36b15adb7",
+   "source": "arbeitnow",
+   "title": "Werkstudent Productontwikkeling (L&D)",
+   "company": "BHV.NL",
+   "location": "Nijmegen",
+   "region": "other",
+   "remote": false,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:31:15.000Z",
+   "url": "https://www.arbeitnow.nl/jobs/companies/bhvnl/werkstudent-productontwikkeling-ld-nijmegen-23679",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "ad81b12e326efd96",
+   "source": "arbeitnow",
+   "title": "Werkstudent Online-Marketing (m/w/d)",
+   "company": "experics digital GmbH",
+   "location": "Lingen",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:31:14.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/experics-digital-gmbh/werkstudent-online-marketing-lingen-28804",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "68fb763d5d1dbf18",
+   "source": "arbeitnow",
+   "title": "Event Manager (m/w/d), Teilzeit",
+   "company": "experics digital GmbH",
+   "location": "Lingen",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:31:14.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/experics-digital-gmbh/event-manager-teilzeit-lingen-136552",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "ebfdb5e8ecddc444",
+   "source": "arbeitnow",
+   "title": "Werkstudent:in AI Workflow Architect (m/w/d) I Hybrid",
+   "company": "Palmer Hargreaves GmbH",
+   "location": "Cologne",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:31:14.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/palmer-hargreaves-gmbh/werkstudentin-ai-workflow-architect-i-hybrid-cologne-485516",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "fb9622046ecca6c4",
+   "source": "arbeitnow",
+   "title": "Founders Associate @Consumer Stealth Startup",
+   "company": "Fortisana",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:31:14.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/fortisana/founders-associate-at-consumer-stealth-startup-berlin-239543",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "b3b54f6cb365fc58",
+   "source": "arbeitnow",
+   "title": "Team Lead (w/m/d) Kundenbindung - Frankreich",
+   "company": "IONOS SE",
+   "location": "Zweibrücken",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:31:14.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/ionos-se/team-lead-kundenbindung-frankreich-zweibrucken-22952",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "54379c0ac53adcd6",
+   "source": "jobicy",
+   "title": "Sales Development Representative, DACH",
+   "company": "Keyfactor, Inc.",
+   "location": "Austria, Germany, Switzerland",
+   "region": "dach",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:30:40.000Z",
+   "url": "https://jobicy.com/jobs/167890-sales-development-representative-dach-2",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "3eb17b28fd82b606",
+   "source": "jobicy",
+   "title": "Partnerships Manager (North West)",
+   "company": "Allica Bank",
+   "location": "UK",
+   "region": "europe",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:30:38.000Z",
+   "url": "https://jobicy.com/jobs/167889-partnerships-manager-north-west",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "913069955517cb16",
+   "source": "jobicy",
+   "title": "Solutions Engineer - EDI/e-invoicing (f/m/d) - with German or Spanish",
+   "company": "ecosio",
+   "location": "Austria, Croatia, France, Germany, Hungary, Italy, Portugal, Spain, UK",
+   "region": "dach",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:30:36.000Z",
+   "url": "https://jobicy.com/jobs/167888-solutions-engineer-edi-e-invoicing-f-m-d-with-german-or-spanish",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "b7f70f0ccac135a2",
+   "source": "jobicy",
+   "title": "Field Sales Representative - Sheffield",
+   "company": "Teya",
+   "location": "UK",
+   "region": "europe",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": "30.000–54.000 GBP",
+   "postedAt": "2026-12-07T12:30:29.000Z",
+   "url": "https://jobicy.com/jobs/167884-field-sales-representative-sheffield",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "60076df8ed399c7e",
+   "source": "jobicy",
+   "title": "Growth Lead D2C - Acquisition & Lifecycle",
+   "company": "Airtm",
+   "location": "LATAM",
+   "region": "other",
+   "remote": true,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:29:43.000Z",
+   "url": "https://jobicy.com/jobs/167877-growth-lead-d2c-acquisition-lifecycle",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "f6edaec34dd81907",
+   "source": "arbeitnow",
+   "title": "Staff Product Designer, Graphics & Motion",
+   "company": "HighLevel",
+   "location": "United Kingdom",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "design",
+   "salary": null,
+   "postedAt": "2026-12-07T12:07:53.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/highlevel/staff-product-designer-graphics-motion-united-kingdom-480116",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "5ce3db1a098798f3",
+   "source": "arbeitnow",
+   "title": "Lead iOS Engineer",
+   "company": "Zopa",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:07:53.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zopa/lead-ios-engineer-london-342326",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "53c43d1db98e6a5b",
+   "source": "arbeitnow",
+   "title": "Lead Android Engineer",
+   "company": "Zopa",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:07:53.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/zopa/lead-android-engineer-london-351120",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "fd1f32c8db1c5ff5",
+   "source": "arbeitnow",
+   "title": "Java Software Engineer – Deviens un développeur augmenté",
+   "company": "SFEIR",
+   "location": "Bordeaux",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:07:52.000Z",
+   "url": "https://www.arbeitnow.fr/jobs/companies/sfeir/java-software-engineer-deviens-un-developpeur-augmente-bordeaux-389748",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "1a7c4811f8aabd7e",
+   "source": "arbeitnow",
+   "title": "Area Director",
+   "company": "Ivcevidensia",
+   "location": "Midhurst, West Sussex, England",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:07:50.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/ivcevidensia/area-director-midhurst-west-sussex-england-303335",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "c62b796029be831f",
+   "source": "arbeitnow",
+   "title": "Senior Product Manager - POS Payments (m/f/d)",
+   "company": "Unzer",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:07:49.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/unzer/senior-product-manager-pos-payments-berlin-465814",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "96c340a39f28a381",
+   "source": "arbeitnow",
+   "title": "Platform Engineer",
+   "company": "Octopus Energy Group",
+   "location": "London (GB)",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:07:49.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/octopus-energy-group/platform-engineer-london-gb-205323",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "827c8820d8fbf8ee",
+   "source": "arbeitnow",
+   "title": "Associate Account Executive",
+   "company": "Firemon",
+   "location": "Germany, Remote",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:07:48.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/firemon/remote-associate-account-executive-472169",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "dcad866230a5280b",
+   "source": "arbeitnow",
+   "title": "Lead Data Analytics H/F",
+   "company": "Octopus Energy Group",
+   "location": "Paris (FR)",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:07:48.000Z",
+   "url": "https://www.arbeitnow.fr/jobs/companies/octopus-energy-group/lead-data-analytics-h-f-paris-fr-55588",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "26bbc8ee774124a0",
+   "source": "arbeitnow",
+   "title": "Consultant & Account Manager (H/F)",
+   "company": "Moka.care",
+   "location": "Paris",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:07:46.000Z",
+   "url": "https://www.arbeitnow.fr/jobs/companies/mokacare/consultant-account-manager-h-f-paris-428357",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "8824a67dda73cae6",
+   "source": "arbeitnow",
+   "title": "Junior Performance Marketing Manager (m/w/d)",
+   "company": "ZweiDigital GmbH",
+   "location": "Frankfurt am Main",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "media",
+   "salary": null,
+   "postedAt": "2026-12-07T12:00:51.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/zweidigital-gmbh/junior-performance-marketing-manager-frankfurt-am-main-372340",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "6e775ae9eb9e92ed",
+   "source": "arbeitnow",
+   "title": "Social Media Manager (m/w/d), Teilzeit",
+   "company": "experics digital GmbH",
+   "location": "Lingen",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:00:51.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/experics-digital-gmbh/social-media-manager-teilzeit-lingen-77877",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "72239e5cd9da52c7",
+   "source": "arbeitnow",
+   "title": "Recruiter",
+   "company": "CBRE Global Workplace Solutions",
+   "location": "Amsterdam",
+   "region": "europe",
+   "remote": false,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:00:51.000Z",
+   "url": "https://www.arbeitnow.nl/jobs/companies/cbre-global-workplace-solutions/recruiter-amsterdam-171057",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "0ad4dbf6630a8416",
+   "source": "arbeitnow",
+   "title": "Junior Influencer Marketing Manager (m/w/d)",
+   "company": "yfood Labs GmbH",
+   "location": "Munich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:00:50.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/yfood-labs-gmbh/junior-influencer-marketing-manager-munich-72139",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "52ae91015f8c4fc3",
+   "source": "arbeitnow",
+   "title": "Technical Account Manager (m/w/d) – Hybrid",
+   "company": "Arc Horizon GmbH",
+   "location": "Leipzig",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:00:50.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/arc-horizon-gmbh/technical-account-manager-hybrid-leipzig-101959",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "4e70c143a07f8ab2",
+   "source": "arbeitnow",
+   "title": "Senior Lead, Global Client Success Manager (m/f/x)",
+   "company": "Progyny Global",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": false,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:00:50.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/progyny-global/senior-lead-global-client-success-manager-berlin-189418",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "e58a2ccf96b6901b",
+   "source": "arbeitnow",
+   "title": "Praktikum / Praxissemester / Bachelor- Masterarbeit",
+   "company": "Wasserkraft Volk AG",
+   "location": "Gutach im Breisgau",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:00:50.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/wasserkraft-volk-ag/praktikum-praxissemester-bachelor-masterarbeit-gutach-im-breisgau-124521",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "e9abbf70f1128da4",
+   "source": "arbeitnow",
+   "title": "Werkstudent Performance Marketing Manager (m/w/d)",
+   "company": "ZweiDigital GmbH",
+   "location": "Frankfurt am Main",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "media",
+   "salary": null,
+   "postedAt": "2026-12-07T12:00:50.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/zweidigital-gmbh/werkstudent-performance-marketing-manager-frankfurt-am-main-334065",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "f3f462a2fa2c5ca5",
+   "source": "arbeitnow",
+   "title": "Product Developer",
+   "company": "OLR Holdings Ltd trading as DFYNE",
+   "location": "Uddingston",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T12:00:50.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/olr-holdings-ltd-trading-as-dfyne/product-developer-uddingston-320807",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "0333088ea3ff722c",
+   "source": "arbeitnow",
+   "title": "Werkstudent (m/w/d) Technische Dokumentation (BU1)",
+   "company": "Live Reply GmbH",
+   "location": "Düsseldorf",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:30:53.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/live-reply-gmbh/werkstudent-technische-dokumentation-bu1-dusseldorf-295210",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "c4f9d3e946c7c4fe",
+   "source": "arbeitnow",
+   "title": "Elektroniker / technischer Vertriebsmitarbeiter (m/w/d)",
+   "company": "Riverstate Premium Recruiting",
+   "location": "Oldenburg",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:30:53.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/riverstate-premium-recruiting/elektroniker-technischer-vertriebsmitarbeiter-oldenburg-211573",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "08a0107d0163663d",
+   "source": "arbeitnow",
+   "title": "Corporate Marketing & Communications Manager (m/w/d) in Teilzeit (20 Std.)",
+   "company": "evolutiq GmbH",
+   "location": "Cologne",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:30:53.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/evolutiq-gmbh/corporate-marketing-communications-manager-in-teilzeit-20-std-cologne-260379",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "a773464a598b4f77",
+   "source": "arbeitnow",
+   "title": "PR Campaign Manager (m/w/d)",
+   "company": "BOLD & EPIC GmbH",
+   "location": "Stuttgart",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:30:53.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/bold-epic-gmbh/pr-campaign-manager-stuttgart-276461",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "d5c8137b714f7206",
+   "source": "arbeitnow",
+   "title": "(Senior) Customer Success Manager (m/w/d)",
+   "company": "Birdsview GmbH",
+   "location": "Düsseldorf",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:30:52.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/birdsview-gmbh/senior-customer-success-manager-dusseldorf-118845",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "05398e73a3a87d98",
+   "source": "arbeitnow",
+   "title": "Praktikum / Werkstudium im Brandmanagement Social Media & Content Creation [m/w/d]",
+   "company": "Textildruck Europa GmbH",
+   "location": "Halle (Saale)",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:30:52.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/textildruck-europa-gmbh/praktikum-werkstudium-im-brandmanagement-social-media-content-creation-halle-saale-396574",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "5c6dc61f8f024f2d",
+   "source": "jobicy",
+   "title": "Corporate Account Executive",
+   "company": "Neo4j",
+   "location": "USA",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": "200.000–240.000 USD",
+   "postedAt": "2026-12-07T11:18:14.000Z",
+   "url": "https://jobicy.com/jobs/167866-corporate-account-executive-2",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "aea61ca9f7caf11d",
+   "source": "arbeitnow",
+   "title": "Content Creator & Backoffice-Assistenz (m/w/d) - Teilzeit, 100 % remote",
+   "company": "Healthucate GmbH",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:00:52.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/healthucate-gmbh/content-creator-backoffice-assistenz-teilzeit-100-remote-berlin-489920",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "83c3494b81028f40",
+   "source": "arbeitnow",
+   "title": "IT-Administrator",
+   "company": "PALTRON GmbH",
+   "location": "Hamburg",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:00:52.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/paltron-gmbh/it-administrator-hamburg-480050",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "b3f3436dc506cd64",
+   "source": "arbeitnow",
+   "title": "Customer Service Specialist",
+   "company": "livom möbel ag",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:00:52.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/livom-mobel-ag/customer-service-specialist-berlin-342048",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "d9200c4fb2a62708",
+   "source": "arbeitnow",
+   "title": "AI-First Marketer (m/w/d)",
+   "company": "Jordan Olivenöl Gmbh",
+   "location": "Solingen",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:00:52.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/jordan-olivenol-gmbh/ai-first-marketer-solingen-62591",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "a293e35d4694da82",
+   "source": "arbeitnow",
+   "title": "Legal Counsel & Compliance Officer (m/f/d)",
+   "company": "ICBC Frankfurt Branch",
+   "location": "Frankfurt am Main",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:00:52.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/icbc-frankfurt-branch/legal-counsel-compliance-officer-frankfurt-am-main-475385",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "77a0e53fe433c531",
+   "source": "arbeitnow",
+   "title": "Außendienst Vertrieb Tiefbau (m/w/d)",
+   "company": "ReSus Consult GmbH",
+   "location": "Düsseldorf",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T11:00:52.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/resus-consult-gmbh/aussendienst-vertrieb-tiefbau-dusseldorf-475779",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "a561c8bd1bfa4f00",
+   "source": "arbeitnow",
+   "title": "IT Specialist – QC Laboratory Systems",
+   "company": "gloor&lang AG",
+   "location": "Neuchâtel",
+   "region": "other",
+   "remote": false,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:30:55.000Z",
+   "url": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/it-specialist-qc-laboratory-systems-neuchatel-473697",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "180358ca2cb51835",
+   "source": "arbeitnow",
+   "title": "Senior Fullstack Softwareentwickler (m/w/d) - Web Backend und Frontend",
+   "company": "Nantis GmbH",
+   "location": "Stuttgart",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:30:55.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/nantis-gmbh/senior-fullstack-softwareentwickler-web-backend-und-frontend-stuttgart-66563",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "e42330db473fe7e4",
+   "source": "arbeitnow",
+   "title": "Werkstudent (m/w/d) Controlling & Planung (für Partner- und Portfoliounternehmen)",
+   "company": "PAPA OSCAR Ventures",
+   "location": "Frankfurt am Main",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:30:53.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/papa-oscar-ventures/werkstudent-controlling-planung-fur-partner-und-portfoliounternehmen-frankfurt-am-main-327830",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "cda399dec9275ead",
+   "source": "arbeitnow",
+   "title": "Projekt-Manager (m/w/d) – Softwareentwicklung & Digitalisierung",
+   "company": "h3ko Betriebsgesellschaft mbH",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": false,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:30:53.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/h3ko-betriebsgesellschaft-mbh/projekt-manager-softwareentwicklung-digitalisierung-berlin-95785",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "2d9187ccc3dc4a6e",
+   "source": "jobicy",
+   "title": "Freelance Mid-Senior Campaign Manager Food (Meal prep) & Lifestyle (UK)",
+   "company": "Kyra",
+   "location": "UK",
+   "region": "europe",
+   "remote": true,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:23:42.000Z",
+   "url": "https://jobicy.com/jobs/167859-freelance-mid-senior-campaign-manager-food-meal-prep-lifestyle-uk",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "91b2472306abe723",
+   "source": "jobicy",
+   "title": "Junior Campaign Manager, Influencer Marketing, CPG (Freelance, German Based)",
+   "company": "Kyra",
+   "location": "Germany",
+   "region": "dach",
+   "remote": true,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:23:08.000Z",
+   "url": "https://jobicy.com/jobs/167855-junior-campaign-manager-influencer-marketing-cpg-freelance-german-based",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "3e6451a5ece282f0",
+   "source": "jobicy",
+   "title": "Sales Manager - Medical Education",
+   "company": "AMBOSS",
+   "location": "Brazil",
+   "region": "other",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:23:06.000Z",
+   "url": "https://jobicy.com/jobs/167854-sales-manager-medical-education",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "78f0df76709be265",
+   "source": "jobicy",
+   "title": "Commercial Account Executive (EMEA)",
+   "company": "infisical",
+   "location": "UK",
+   "region": "europe",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:23:04.000Z",
+   "url": "https://jobicy.com/jobs/167853-commercial-account-executive-emea",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "0c6023b8d930b8f0",
+   "source": "jobicy",
+   "title": "Product Manager",
+   "company": "Trading 212",
+   "location": "Bulgaria, Germany, Ireland, Poland, Spain, UK",
+   "region": "dach",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:23:01.000Z",
+   "url": "https://jobicy.com/jobs/167852-product-manager-18",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "68d27ed2e5f79959",
+   "source": "jobicy",
+   "title": "Enterprise Account Executive - Florida",
+   "company": "Glow",
+   "location": "USA",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:20:32.000Z",
+   "url": "https://jobicy.com/jobs/167849-enterprise-account-executive-florida",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "a795eab58ec378ab",
+   "source": "arbeitnow",
+   "title": "Senior Platform Engineer (m/w/d)",
+   "company": "Recare Deutschland GmbH",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:20:16.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/senior-platform-engineer-berlin-62320",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "e11e762c36119d2e",
+   "source": "jobicy",
+   "title": "Enterprise Account Executive - Philadelphia",
+   "company": "Glow",
+   "location": "USA",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:19:35.000Z",
+   "url": "https://jobicy.com/jobs/167844-enterprise-account-executive-philadelphia",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "e1af5ae02677390c",
+   "source": "jobicy",
+   "title": "Enterprise Account Executive - Missouri",
+   "company": "Glow",
+   "location": "USA",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:19:30.000Z",
+   "url": "https://jobicy.com/jobs/167842-enterprise-account-executive-missouri",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "c7fcd555b0b91885",
+   "source": "jobicy",
+   "title": "Data Scientist - Music Promotion",
+   "company": "Spotify",
+   "location": "USA",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": "94.584–135.121 USD",
+   "postedAt": "2026-12-07T10:19:28.000Z",
+   "url": "https://jobicy.com/jobs/167841-data-scientist-music-promotion-3",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "cccc9d3007c34cc4",
+   "source": "jobicy",
+   "title": "Senior Field & Channel Marketing Manager (West)",
+   "company": "Glow",
+   "location": "USA",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:19:25.000Z",
+   "url": "https://jobicy.com/jobs/167840-senior-field-channel-marketing-manager-west",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "11db6e360400b24a",
+   "source": "arbeitnow",
+   "title": "Senior DevOps Engineer (m/w/d) - Java / Kotlin / Grafana (Ref.Nr.: 48490)",
+   "company": "Wavestone Germany AG",
+   "location": "Zürich",
+   "region": "dach",
+   "remote": false,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:00:50.000Z",
+   "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-devops-engineer-java-kotlin-grafana-refnr-48490-zurich-172189",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "b631bd131183d012",
+   "source": "arbeitnow",
+   "title": "Expert IBM MQ Engineer / DevOps Engineer (m/w/d) (Ref.Nr.: 48489)",
+   "company": "Wavestone Germany AG",
+   "location": "Zürich",
+   "region": "dach",
+   "remote": false,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:00:50.000Z",
+   "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/expert-ibm-mq-engineer-devops-engineer-refnr-48489-zurich-30036",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "33fb36437b8d32f7",
+   "source": "arbeitnow",
+   "title": "Talent Acquisition Manager (m/w/d)",
+   "company": "SEVEST",
+   "location": "Munich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:00:50.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/sevest/talent-acquisition-manager-munich-101669",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "d6eeae958b999cad",
+   "source": "arbeitnow",
+   "title": "Data Scientist Fund Marketing",
+   "company": "coni+partner AG",
+   "location": "Zürich",
+   "region": "dach",
+   "remote": false,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:00:49.000Z",
+   "url": "https://www.arbeitnow.ch/jobs/companies/conipartner-ag/data-scientist-fund-marketing-zurich-465533",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "f61848460f0119fc",
+   "source": "arbeitnow",
+   "title": "Senior Fullstack-Entwickler (m/w/d) – PHP/Symfony & React -",
+   "company": "Girona Softwareentwicklung GmbH",
+   "location": "Berlin",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:00:49.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/girona-softwareentwicklung-gmbh/senior-fullstack-entwickler-php-symfony-react-berlin-463703",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "bd12ad59570f3409",
+   "source": "arbeitnow",
+   "title": "Junior Marketing & Social Media Spezialist (m/w/d)",
+   "company": "BIT Informationssysteme GmbH",
+   "location": "Wendelsheim",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:00:49.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/bit-informationssysteme-gmbh/junior-marketing-social-media-spezialist-wendelsheim-468586",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "065a094d0b6e224b",
+   "source": "arbeitnow",
+   "title": "Technical Customer Success Manager (m/w/d)",
+   "company": "PartSpace GmbH",
+   "location": "Deggendorf",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T10:00:49.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/partspace-gmbh/technical-customer-success-manager-deggendorf-350469",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "7e13f97feab51a8c",
+   "source": "arbeitnow",
+   "title": "Fire Engineer Graduate",
+   "company": "Jensenhughes",
+   "location": "Sydney, Australia",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:55:16.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/jensenhughes/fire-engineer-graduate-sydney-australia-318239",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "530a4dfb3ad5ee5a",
+   "source": "arbeitnow",
+   "title": "AI Applied Engineer",
+   "company": "Artefactlinkedin",
+   "location": "Lausanne, Vaud",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:55:15.000Z",
+   "url": "https://www.arbeitnow.ch/jobs/companies/artefactlinkedin/ai-applied-engineer-lausanne-vaud-16173",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "4ec264ebeaaab1d2",
+   "source": "arbeitnow",
+   "title": "Senior Medewerker Ramp (Voorman)",
+   "company": "dnata B.V.",
+   "location": "Schiphol, Noord-Holland, Nederland",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:51:39.000Z",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dnata-bv/senior-medewerker-ramp-voorman-schiphol-207965",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "4b721bb7c8320e78",
+   "source": "arbeitnow",
+   "title": "Senior Medewerker Bagage",
+   "company": "dnata B.V.",
+   "location": "Schiphol, Noord-Holland, Nederland",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:51:39.000Z",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dnata-bv/senior-medewerker-bagage-schiphol-10105",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "699819190f2cf7e5",
+   "source": "arbeitnow",
+   "title": "Stagecoördinator",
+   "company": "dnata B.V.",
+   "location": "Schiphol, Noord-Holland, Nederland",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:51:39.000Z",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dnata-bv/stagecoordinator-schiphol-362531",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "44d8f02df83baf34",
+   "source": "arbeitnow",
+   "title": "Senior Passenger Services Agent",
+   "company": "dnata B.V.",
+   "location": "Schiphol, Noord-Holland, Nederland",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:51:39.000Z",
+   "url": "https://www.arbeitnow.nl/jobs/companies/dnata-bv/senior-passenger-services-agent-schiphol-398542",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "fb13b4654e8600c2",
+   "source": "arbeitnow",
+   "title": "People Business Partner",
+   "company": "Bitvavo",
+   "location": "Headquarters",
+   "region": "other",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:40:10.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/bitvavo/people-business-partner-headquarters-184573",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "63f8fb46435f89ce",
+   "source": "arbeitnow",
+   "title": "Senior Product Designer (Information Design)",
+   "company": "Conveo",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "design",
+   "salary": null,
+   "postedAt": "2026-12-07T09:40:10.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/conveo/senior-product-designer-information-design-london-17735",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "1416563b64a111bb",
+   "source": "arbeitnow",
+   "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+   "company": "Keyrock",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:40:09.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/keyrock/defi-quant-research-intern-digital-assets-market-making-brussels-london-111468",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "b2ce9595d10eaad8",
+   "source": "arbeitnow",
+   "title": "Director of Data",
+   "company": "Omaze",
+   "location": "London",
+   "region": "europe",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:40:09.000Z",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/omaze/director-of-data-london-106582",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "42090a4b88b89eec",
+   "source": "arbeitnow",
+   "title": "Electrical / Electronics Technician",
+   "company": "Proxima Fusion GmbH",
+   "location": "Munich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:40:09.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/proxima-fusion-gmbh/electrical-electronics-technician-munich-388287",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "dd363232c48e88ae",
+   "source": "arbeitnow",
+   "title": "Senior Java/Kotlin Engineer – Zahlungsverkehr",
+   "company": "PROSTAFF Schweiz GmbH",
+   "location": "Zürich",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:31:28.000Z",
+   "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/senior-java-kotlin-engineer-zahlungsverkehr-zurich-301096",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "24e3397fc5675632",
+   "source": "arbeitnow",
+   "title": "Finance Manager (m/w/d)",
+   "company": "G&N Gruppe",
+   "location": "Langenfeld",
+   "region": "dach",
+   "remote": false,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-07T09:31:28.000Z",
+   "url": "https://www.arbeitnow.com/jobs/companies/gn-gruppe/finance-manager-langenfeld-11372",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
   {
    "id": "36f07053900fd248",
    "source": "arbeitnow",
@@ -3634,6 +5618,38 @@
    "lastSeen": "2026-12-07"
   },
   {
+   "id": "ff0564eb2c03ae46",
+   "source": "remoteok",
+   "title": "Senior Security Engineer AI and Cloud",
+   "company": "SimSpace Corporation",
+   "location": "Worldwide",
+   "region": "worldwide",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": "110.000–170.000 USD",
+   "postedAt": "2026-12-06T16:00:27.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-security-engineer-ai-and-cloud-simspace-corporation-1138681",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "85189bc9c223b9c7",
+   "source": "remoteok",
+   "title": "Software Engineer",
+   "company": "BHG Financial",
+   "location": "Remote, Florida",
+   "region": "worldwide",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-06T16:00:20.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-bhg-financial-1138680",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
    "id": "cd0e77d9f91d35cf",
    "source": "arbeitnow",
    "title": "Junior Legal - IT/Software & Contracts ( M/F)",
@@ -3762,6 +5778,22 @@
    "lastSeen": "2026-12-07"
   },
   {
+   "id": "398bd8ee97153bad",
+   "source": "remoteok",
+   "title": "Quality Assurance Engineer (Enterprise Solutions)",
+   "company": "CFRA Research",
+   "location": "Asia",
+   "region": "other",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-06T15:40:04.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
    "id": "4174e527ce8b984d",
    "source": "arbeitnow",
    "title": "Principal Test Engineer",
@@ -3790,6 +5822,22 @@
    "salary": null,
    "postedAt": "2026-12-06T15:30:54.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/timco/ai-engineer-full-stack-developer-berlin-423233",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "a93f0541c8bea8ea",
+   "source": "remoteok",
+   "title": "Sr. Product Designer",
+   "company": "Tithely",
+   "location": "US Only",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "design",
+   "salary": "130.000–160.000 USD",
+   "postedAt": "2026-12-06T15:20:07.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-product-designer-tithely-1138678",
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-07"
   },
@@ -3906,6 +5954,54 @@
    "lastSeen": "2026-12-07"
   },
   {
+   "id": "819a7bc356a66a25",
+   "source": "remoteok",
+   "title": "Client Success Manager, Partnerships",
+   "company": "CFRA Research",
+   "location": "US Only",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": "55.000–70.000 USD",
+   "postedAt": "2026-12-06T15:00:05.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-client-success-manager-partnerships-cfra-research-1138677",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "929fc07db5c5878a",
+   "source": "remoteok",
+   "title": "Data Scientist, Equity Research",
+   "company": "CFRA Research",
+   "location": "Asia",
+   "region": "other",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-06T14:40:06.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-data-scientist-equity-research-cfra-research-1138676",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "77a6ef3c55c7bff2",
+   "source": "remoteok",
+   "title": "Staff DevOps Engineer",
+   "company": "ProphetX",
+   "location": "US Only",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": "180.000–220.000 USD",
+   "postedAt": "2026-12-06T14:20:09.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-engineer-prophetx-1138675",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
    "id": "d353f4d9e73dc05d",
    "source": "arbeitnow",
    "title": "(Senior) Operations Manager in Remote E-Commerce Agentur (m/w/d) · Remote",
@@ -3934,6 +6030,86 @@
    "salary": null,
    "postedAt": "2026-12-06T14:00:52.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/project-bay-workation-hotel-ug-haftungsbeschrankt/digital-communitymanagerin-lietzow-301797",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "bf36595df30c1a6e",
+   "source": "remoteok",
+   "title": "Account Director",
+   "company": "Gravity Global",
+   "location": "US Only",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-06T14:00:04.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-account-director-gravity-global-1138674",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "1f35a1d0dfdf49e3",
+   "source": "remoteok",
+   "title": "Implementation Engineer - Contract",
+   "company": "Intermedia",
+   "location": "US Only",
+   "region": "usa",
+   "remote": true,
+   "type": "freelance",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-06T12:40:08.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-contract-intermedia-1138670",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "7e81600a7827930e",
+   "source": "remoteok",
+   "title": "Associate Attorney",
+   "company": "Meltzer Hellrung LLC",
+   "location": "US Only",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": "95.000–140.000 USD",
+   "postedAt": "2026-12-06T12:00:05.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-associate-attorney-meltzer-hellrung-llc-1138668",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "b5572661a32b3595",
+   "source": "remoteok",
+   "title": "Billing Specialist",
+   "company": "Meltzer Hellrung LLC",
+   "location": "Asia",
+   "region": "other",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-06T11:40:06.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-billing-specialist-meltzer-hellrung-llc-1138667",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "53eadd1b07153c85",
+   "source": "remoteok",
+   "title": "Full-Cycle Marketing Recruiter (Agency | Remote)",
+   "company": "ProperExpression",
+   "location": "Canada Only",
+   "region": "usa",
+   "remote": true,
+   "type": "permanent",
+   "role": "other",
+   "salary": null,
+   "postedAt": "2026-12-06T10:20:04.000Z",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-cycle-marketing-recruiter-agency-remote-properexpression-1138663",
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-07"
   },
@@ -4446,6 +6622,38 @@
    "salary": null,
    "postedAt": "2026-11-19T18:10:06.000Z",
    "url": "https://himalayas.app/companies/intermedia-intelligent-communications/jobs/senior-ui-ux-designer?utm_source=api",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "0d1e51f6e3fae6d2",
+   "source": "bundesagentur",
+   "title": "Senior UX Designer:in für Enterprise UX – full remote möglich",
+   "company": "zollsoft GmbH",
+   "location": "Hamburg, HAMBURG, DEUTSCHLAND",
+   "region": "dach",
+   "remote": null,
+   "type": "permanent",
+   "role": "design",
+   "salary": null,
+   "postedAt": "2026-11-11T00:00:00.000Z",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-b9cd12aa_JB5295871-S",
+   "firstSeen": "2026-12-07",
+   "lastSeen": "2026-12-07"
+  },
+  {
+   "id": "1221f6bbf0e9d27d",
+   "source": "bundesagentur",
+   "title": "UX Designer:in für tomedo®",
+   "company": "zollsoft GmbH",
+   "location": "Schleswig, SCHLESWIG_HOLSTEIN, DEUTSCHLAND",
+   "region": "dach",
+   "remote": null,
+   "type": "permanent",
+   "role": "design",
+   "salary": null,
+   "postedAt": "2026-11-09T00:00:00.000Z",
+   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/13635-2917c47b_JB5294612-S",
    "firstSeen": "2026-12-07",
    "lastSeen": "2026-12-07"
   },
@@ -16287,7 +18495,7 @@
    "postedAt": "2026-12-04T15:47:40.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/carvinci/customer-success-managerin-kundenbetreuung-munster-80406",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "b3af28d37ba113c9",
@@ -17247,7 +19455,7 @@
    "postedAt": "2026-12-04T14:01:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/leyselect-gmbh/it-systemtechniker-miwid-bremen-340847",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "5dfd2273d16b5f88",
@@ -18015,7 +20223,7 @@
    "postedAt": "2026-12-04T11:31:08.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/tipico/filialleiter-gerne-quereinsteiger-mannheim-146621",
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "466f4ee0c07f069f",
@@ -33263,7 +35471,7 @@
    "postedAt": "2026-12-02T15:31:41.000Z",
    "url": "https://www.arbeitnow.fr/jobs/companies/one-mobility/process-engineer-injection-molding-masevaux-niederbruck-124572",
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "6c525d5a3a3a29b4",
@@ -51471,7 +53679,7 @@
    "postedAt": "2026-12-01T10:00:55.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/tipico/filialleiter-gerne-quereinsteiger-berlin-334342",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "21b4ec8f2634df62",
@@ -53215,7 +55423,7 @@
    "postedAt": "2026-12-01T09:02:37.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/software-developer-schwerpunkt-angular-nuremberg-400153",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "d33d113010157aa5",
@@ -53455,7 +55663,7 @@
    "postedAt": "2026-12-01T08:31:00.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/leyselect-gmbh/lead-azure-platform-engineer-miwid-essen-442291",
    "firstSeen": "2026-12-02",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "67a1abe6cd2b573f",
@@ -60991,7 +63199,7 @@
    "postedAt": "2026-11-30T11:00:53.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-osnabruck-24983",
    "firstSeen": "2026-11-30",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "e3b2d82efc834beb",
@@ -80863,7 +83071,7 @@
    "postedAt": "2026-11-28T04:07:52.000Z",
    "url": "https://jobicy.com/jobs/164600-presales-engineer-2",
    "firstSeen": "2026-11-28",
-   "lastSeen": "2026-11-28"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "f67f0bd7625a91ac",
@@ -104799,7 +107007,7 @@
    "postedAt": "2026-11-26T00:55:25.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/platform-engineer-27298",
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "bdd989baae077de8",
@@ -125103,7 +127311,7 @@
    "postedAt": "2026-11-24T10:31:12.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/mediengruppe-kreiszeitung/ausbildung-zum-zur-medienkaufmann-frau-digital-und-print-syke-392502",
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "f55b3a2028f886a0",
@@ -132223,7 +134431,7 @@
    "postedAt": "2026-11-23T13:30:53.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-halle-saale-411419",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-11-24"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "2fb76439ae4ec4cc",
@@ -133263,7 +135471,7 @@
    "postedAt": "2026-11-23T10:30:43.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/tipico/stellvertretende-filialleitung-gerne-quereinsteiger-berlin-498614",
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-11-24"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "6d48b8c5bad1726e",
@@ -154655,7 +156863,7 @@
    "postedAt": "2026-11-21T03:26:46.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-product-designer-remote-in-europe-amsterdam-443609",
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "5d2a5d7c9d0e0339",
@@ -166079,7 +168287,7 @@
    "postedAt": "2026-11-20T06:55:23.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/manygroup/senior-people-advisor-157201",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "e4d720b127786707",
@@ -171215,7 +173423,7 @@
    "postedAt": "2026-11-20T00:00:00.000Z",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12811-2382189-S",
    "firstSeen": "2026-11-20",
-   "lastSeen": "2026-11-25"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "6c6e82d189dcc523",
@@ -208431,7 +210639,7 @@
    "postedAt": "2026-11-17T11:30:42.000Z",
    "url": "https://www.arbeitnow.fr/jobs/companies/groupe-cybertek/agent-administratif-sav-bordeaux-83599",
    "firstSeen": "2026-11-17",
-   "lastSeen": "2026-12-06"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "233eec9321bfb965",
@@ -233695,7 +235903,7 @@
    "postedAt": "2026-11-13T21:45:27.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/flix/werkstudent-dienstleistungsmanagement-berlin-445465",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-11-16"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "0a8a916c75614bea",
@@ -233727,7 +235935,7 @@
    "postedAt": "2026-11-13T21:45:27.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/flix/werkstudent-serivce-excellence-berlin-68864",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-11-16"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "08b752523c5fc1b1",
@@ -235999,7 +238207,7 @@
    "postedAt": "2026-11-13T18:31:14.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-fr-bnl-se-berlin-165357",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "18560367799cbc07",
@@ -236015,7 +238223,7 @@
    "postedAt": "2026-11-13T18:31:14.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-enterprise-account-executive-uki-nordics-berlin-275040",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-04"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "f3b2bd93308bb692",
@@ -236655,7 +238863,7 @@
    "postedAt": "2026-11-13T16:00:51.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/backoffice-manager-auch-quereinstieg-stuttgart-447587",
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-11-29"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "c6fb9bb37d600c61",
@@ -268079,7 +270287,7 @@
    "postedAt": "2026-11-10T22:30:38.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/docu-fix-gmbh/technical-support-implementation-specialist-offenbach-118055",
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-11-11"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "87fdd816797b8941",
@@ -279039,7 +281247,7 @@
    "postedAt": "2026-11-10T10:32:30.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/conroo-gmbh/senior-product-owner-full-time-munich-134243",
    "firstSeen": "2026-11-10",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "7bcb3135dc410935",
@@ -316031,7 +318239,7 @@
    "postedAt": "2026-11-06T11:05:25.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/tecfox-gmbh/senior-fullstack-softwareentwickler-berlin-107693",
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-11-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "62812e2a01ebb030",
@@ -316047,7 +318255,7 @@
    "postedAt": "2026-11-06T11:05:24.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/tecfox-gmbh/senior-frontend-softwareentwickler-berlin-372301",
    "firstSeen": "2026-11-06",
-   "lastSeen": "2026-11-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "13d8cd4375a76e8e",
@@ -373599,7 +375807,7 @@
    "postedAt": "2026-11-01T04:31:42.000Z",
    "url": "https://jobicy.com/jobs/158280-account-executive-mid-market-west",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "7a5249ca8c9eed38",
@@ -373679,7 +375887,7 @@
    "postedAt": "2026-11-01T04:31:30.000Z",
    "url": "https://jobicy.com/jobs/158272-account-development-representative-ii-toronto",
    "firstSeen": "2026-11-01",
-   "lastSeen": "2026-11-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "ab2a70445ddcfd12",
@@ -391311,7 +393519,7 @@
    "postedAt": "2026-10-30T09:01:41.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/praktikum-als-hr-manager-stuttgart-479703",
    "firstSeen": "2026-10-30",
-   "lastSeen": "2026-11-29"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "f1054c8612932b17",
@@ -391375,7 +393583,7 @@
    "postedAt": "2026-10-30T08:31:25.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/e-commerce-marketplace-manager-stuttgart-375261",
    "firstSeen": "2026-10-30",
-   "lastSeen": "2026-11-29"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "bee36ab0816de1d3",
@@ -431055,7 +433263,7 @@
    "postedAt": "2026-10-26T14:17:34.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/fullstack-software-developer-java-angular-nuremberg-65615",
    "firstSeen": "2026-10-27",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "09a410102b0b7b0f",
@@ -441263,7 +443471,7 @@
    "postedAt": "2026-10-25T09:26:06.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/magnet-forensics/senior-technical-support-engineer-united-kingdom-116913",
    "firstSeen": "2026-10-26",
-   "lastSeen": "2026-11-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "9d6c12421d288e73",
@@ -480031,7 +482239,7 @@
    "postedAt": "2026-10-21T18:02:35.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/leyselect-gmbh/teamlead-miwid-it-infrastruktur-frankfurt-am-main-466660",
    "firstSeen": "2026-10-22",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "d82179358626bc61",
@@ -504767,7 +506975,7 @@
    "postedAt": "2026-10-19T09:31:37.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/junior-google-performance-analytics-manager-stuttgart-196768",
    "firstSeen": "2026-10-20",
-   "lastSeen": "2026-11-29"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "d5fa53e661836bd7",
@@ -506767,7 +508975,7 @@
    "postedAt": "2026-10-18T23:55:21.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/elastic/senior-regional-services-partner-emea-central-373909",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "ae94266b7b9baac5",
@@ -506895,7 +509103,7 @@
    "postedAt": "2026-10-18T23:51:51.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/prijsvrij-vakanties/data-engineer-s-hertogenbosch-132377",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "af98b093149a6e5d",
@@ -507087,7 +509295,7 @@
    "postedAt": "2026-10-18T23:40:32.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/mindpeak/full-stack-software-engineer-react-typescript-python-django-hamburg-388907",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "38f4d6b4b00ebb72",
@@ -507503,7 +509711,7 @@
    "postedAt": "2026-10-18T23:07:39.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/zopa/senior-technical-accountant-london-238658",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "e1c9e26fe428b482",
@@ -507519,7 +509727,7 @@
    "postedAt": "2026-10-18T23:07:39.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/zopa/senior-motion-designer-london-261624",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "7d8580865fb3b9b1",
@@ -514127,7 +516335,7 @@
    "postedAt": "2026-10-18T17:55:29.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/ogilvy-uk/strategy-director-london-240321",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "237c9d235a824d4c",
@@ -514511,7 +516719,7 @@
    "postedAt": "2026-10-18T17:31:16.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/legalfly/senior-account-executive-nordics-london-199731",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "6316428dc3ae6de4",
@@ -517071,7 +519279,7 @@
    "postedAt": "2026-10-18T14:31:38.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/currenta-gruppe/teamleiter-technical-support-project-leverkusen-392921",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "ce0079b63b48b2b7",
@@ -517183,7 +519391,7 @@
    "postedAt": "2026-10-18T14:31:36.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/dcf-verlag-gmbh/trainee-developer-programmierer-fur-ki-agenten-koblenz-184393",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "2824d270f082a9f1",
@@ -517951,7 +520159,7 @@
    "postedAt": "2026-10-18T11:31:18.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/soc-architect-delft-146679",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "11d648fd5706b76c",
@@ -517967,7 +520175,7 @@
    "postedAt": "2026-10-18T11:31:18.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/senior-communication-system-engineer-delft-296666",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "3775296cc5c8bdfc",
@@ -517983,7 +520191,7 @@
    "postedAt": "2026-10-18T11:31:18.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/senior-gnss-software-architect-principal-gnss-engineer-delft-353033",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "959cb4687abbbe69",
@@ -517999,7 +520207,7 @@
    "postedAt": "2026-10-18T11:31:18.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/senior-digital-validation-engineer-delft-156301",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "fe12facb38da5263",
@@ -518015,7 +520223,7 @@
    "postedAt": "2026-10-18T11:31:18.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/test-engineer-delft-144727",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "57e849f9384fb455",
@@ -518031,7 +520239,7 @@
    "postedAt": "2026-10-18T11:31:18.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/qualinx/senior-embedded-software-engineer-delft-356687",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "ff1da36fe01d2c8a",
@@ -518143,7 +520351,7 @@
    "postedAt": "2026-10-18T11:31:17.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/salland-engineering/product-engineer-zwolle-252511",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "487a46723808a143",
@@ -518159,7 +520367,7 @@
    "postedAt": "2026-10-18T11:31:17.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/salland-engineering/software-engineer-zwolle-373189",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "1409aa8dc84c81f3",
@@ -518175,7 +520383,7 @@
    "postedAt": "2026-10-18T11:31:17.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/salland-engineering/application-engineer-semiconductor-test-solutions-zwolle-34945",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-22"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "e82cbce127cd5d7e",
@@ -518239,7 +520447,7 @@
    "postedAt": "2026-10-18T11:31:15.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/4allportal-gmbh/quereinstieg-vertrieb-dein-start-im-software-sales-gutersloh-59947",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "3f7e259e68c1cced",
@@ -518255,7 +520463,7 @@
    "postedAt": "2026-10-18T11:31:15.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/4allportal-gmbh/junior-account-executive-dein-karrierestart-im-tech-vertrieb-gutersloh-133219",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "b8962137ade2fe01",
@@ -518287,7 +520495,7 @@
    "postedAt": "2026-10-18T11:31:14.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/primo-marine/senior-technical-advisor-darlington-144513",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "4b009aa7b22f7cc0",
@@ -518303,7 +520511,7 @@
    "postedAt": "2026-10-18T11:31:14.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/primo-marine/senior-cable-advisor-senior-offshore-cable-engineer-cable-installation-advisor-darlington-30624",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "5f7e713f0cbd671f",
@@ -518415,7 +520623,7 @@
    "postedAt": "2026-10-18T11:31:12.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/cortex-reply/finops-data-analyst-consultant-munich-189989",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "b6862854c54ac669",
@@ -519103,7 +521311,7 @@
    "postedAt": "2026-10-18T08:31:34.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/the-entourage-group/mr-porter-london-pastry-senior-chef-de-partie-297715",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "13f049478d1d2bf4",
@@ -519183,7 +521391,7 @@
    "postedAt": "2026-10-18T08:31:33.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/ingestro/product-engineer-gn-berlin-483580",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "10cef8542cc3da16",
@@ -519375,7 +521583,7 @@
    "postedAt": "2026-10-18T08:31:29.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/primion-technology-gmbh/ausbildung-zum-zur-fachinformatiker-in-fur-systemintegration-stetten-am-kalten-markt-417732",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "009f3a352210f06c",
@@ -519423,7 +521631,7 @@
    "postedAt": "2026-10-18T08:31:28.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-sap-s-4hana-utilities-consultant-walldorf-369814",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "6ca5c74cc81b0180",
@@ -519439,7 +521647,7 @@
    "postedAt": "2026-10-18T08:31:28.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-fi-co-consultant-berlin-365101",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "cddd1d680f45b06d",
@@ -519455,7 +521663,7 @@
    "postedAt": "2026-10-18T08:31:28.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-data-migration-architect-berlin-26198",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "f22589d90205aff0",
@@ -519535,7 +521743,7 @@
    "postedAt": "2026-10-18T08:31:28.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-consultant-sap-hcm-py-walldorf-452728",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "d7e9e677f099597b",
@@ -519551,7 +521759,7 @@
    "postedAt": "2026-10-18T08:31:28.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-consultant-sap-hcm-berlin-457471",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "a6f7824abd6c0791",
@@ -519599,7 +521807,7 @@
    "postedAt": "2026-10-18T08:31:28.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/itq/remote-cloud-consultant-architect-dusseldorf-261020",
    "firstSeen": "2026-10-19",
-   "lastSeen": "2026-10-20"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "7b6a20b11e7c7833",
@@ -522655,7 +524863,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-python-entwickler-ratingen-257414",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "e6b4d910c5d7f51d",
@@ -522671,7 +524879,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-product-owner-ratingen-314055",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "e883ce6cdc93ecbe",
@@ -522687,7 +524895,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/remote-senior-fullstack-entwickler-ratingen-428615",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "d715828484f968e3",
@@ -522703,7 +524911,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/remote-senior-devops-engineer-ratingen-155414",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "8b0877a355aa322b",
@@ -522719,7 +524927,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-java-backend-entwickler-ratingen-327085",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "f38309ebfcf741ef",
@@ -522735,7 +524943,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-software-engineer-c-net-azure-ratingen-214229",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "619dc08b42389086",
@@ -522751,7 +524959,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-cloud-entwickler-fur-microsoft-net-aws-ratingen-285257",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "51b80ce40cf38834",
@@ -522767,7 +524975,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-testmanager-testautomatisierer-ratingen-152215",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "e0595a2ac65c51f1",
@@ -522783,7 +524991,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-angular-entwickler-ratingen-90239",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "397b8e2180d7ec91",
@@ -522799,7 +525007,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-devops-engineer-fur-brandenburg-berlin-braunschweig-brunswick-232398",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "2f8cb4db16f7f021",
@@ -522815,7 +525023,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-java-fullstack-entwickler-fur-brandenburg-braunschweig-berlin-brunswick-330276",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "69d42642ad0ccf42",
@@ -522831,7 +525039,7 @@
    "postedAt": "2026-10-18T02:32:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/hyplus-technology-gmbh/senior-test-engineer-fur-brandenburg-braunschweig-berlin-329978",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "f58ab7c49a2e98fb",
@@ -522927,7 +525135,7 @@
    "postedAt": "2026-10-18T02:32:09.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/one-mobility/ausbildung-zum-fachinformatiker-fur-systemintegration-ab-herbst-2027-reutlingen-84388",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "432cb7fac165872f",
@@ -522943,7 +525151,7 @@
    "postedAt": "2026-10-18T02:32:09.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/one-mobility/duales-studium-data-science-kunstliche-intelligenz-ba-ab-oktober-2027-reutlingen-162964",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "6b94265d356ee6e8",
@@ -525679,7 +527887,7 @@
    "postedAt": "2026-10-17T14:40:15.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/trainline/machine-learning-engineering-manager-london-162059",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "642b217a9f2148fe",
@@ -526703,7 +528911,7 @@
    "postedAt": "2026-10-17T08:40:18.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/wayflyer/account-executive-germany-berlin-212011",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "968cd1d470200913",
@@ -526863,7 +529071,7 @@
    "postedAt": "2026-10-17T08:40:16.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/dedale-intelligence/munich-investment-strategy-associate-374981",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-18"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "2783f4a012e4e857",
@@ -526879,7 +529087,7 @@
    "postedAt": "2026-10-17T08:40:16.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/redis/sales-development-representative-german-speaking-london-469998",
    "firstSeen": "2026-10-18",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "7871bc1ec6371cb0",
@@ -527615,7 +529823,7 @@
    "postedAt": "2026-10-17T05:55:17.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/klaviyo/large-enterprise-account-executive-london-225432",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-10-19"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "3fe5841fdb035243",
@@ -527759,7 +529967,7 @@
    "postedAt": "2026-10-17T05:55:15.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-in-build-engineering-cambridge-132308",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-10-18"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "a1b4145d19bc8600",
@@ -527775,7 +529983,7 @@
    "postedAt": "2026-10-17T05:55:15.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-in-build-engineering-bristol-30704",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-10-18"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "7f8efe0c6dabcb9e",
@@ -527791,7 +529999,7 @@
    "postedAt": "2026-10-17T05:55:15.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-in-build-engineering-london-94528",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-10-18"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "e70b0b56e783537f",
@@ -529087,7 +531295,7 @@
    "postedAt": "2026-10-17T02:55:19.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/globalwebindex/senior-data-journalist-london-116585",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-10-18"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "49cff51642de6363",
@@ -529183,7 +531391,7 @@
    "postedAt": "2026-10-17T02:55:18.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/taketwo/senior-lead-servicenow-itom-london-174254",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-10-18"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "548676e6e51eec50",
@@ -536175,7 +538383,7 @@
    "postedAt": "2026-10-16T12:00:51.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/growth-engineer-outbound-data-automation-stuttgart-458130",
    "firstSeen": "2026-10-17",
-   "lastSeen": "2026-11-29"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "6b1b290e59e16087",
@@ -538463,7 +540671,7 @@
    "postedAt": "2026-10-16T07:01:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/pflichtpraktikum-online-marketing-manager-stuttgart-460912",
    "firstSeen": "2026-10-16",
-   "lastSeen": "2026-11-29"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "2e7afd15aaed3b90",
@@ -538479,7 +540687,7 @@
    "postedAt": "2026-10-16T07:01:09.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/pflichtpraktikum-im-bereich-grafikdesign-stuttgart-144742",
    "firstSeen": "2026-10-16",
-   "lastSeen": "2026-11-29"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "cc9663fe7e6f7b50",
@@ -540639,7 +542847,7 @@
    "postedAt": "2026-10-16T02:30:24.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/efficioconsulting/management-consultant-senior-manager-london-222334",
    "firstSeen": "2026-10-16",
-   "lastSeen": "2026-10-16"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "f105f3939a134e6b",
@@ -540655,7 +542863,7 @@
    "postedAt": "2026-10-16T02:30:24.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/efficioconsulting/management-consultant-senior-consultant-london-470566",
    "firstSeen": "2026-10-16",
-   "lastSeen": "2026-10-16"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "1d3600aa896f021f",
@@ -540671,7 +542879,7 @@
    "postedAt": "2026-10-16T02:30:24.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/efficioconsulting/management-consultant-manager-senior-manager-french-speaker-london-48676",
    "firstSeen": "2026-10-16",
-   "lastSeen": "2026-10-16"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "d1aa0c0cbd31812c",
@@ -540719,7 +542927,7 @@
    "postedAt": "2026-10-16T02:30:22.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/e-space/senior-software-engineer-5g-physical-layer-duisburg-germany-84083",
    "firstSeen": "2026-10-16",
-   "lastSeen": "2026-10-17"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "66f92af7f69c7151",
@@ -540735,7 +542943,7 @@
    "postedAt": "2026-10-16T02:30:22.000Z",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/usmobile/senior-product-designer-london-429968",
    "firstSeen": "2026-10-16",
-   "lastSeen": "2026-10-16"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "0626c253cee06088",
@@ -540959,7 +543167,7 @@
    "postedAt": "2026-10-16T02:30:20.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/octopus-energy-group/data-protection-specialist-customer-service-munchen-de-1372",
    "firstSeen": "2026-10-16",
-   "lastSeen": "2026-10-17"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "6654a187820aefc8",
@@ -541935,7 +544143,7 @@
    "postedAt": "2026-10-16T02:30:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/crytek/global-brand-marketing-director-frankfurt-55166",
    "firstSeen": "2026-10-16",
-   "lastSeen": "2026-10-17"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "77817963e2691e4d",
@@ -555407,7 +557615,7 @@
    "postedAt": "2026-10-14T20:32:31.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/prijsvrij-vakanties/backend-developer-s-hertogenbosch-87191",
    "firstSeen": "2026-10-15",
-   "lastSeen": "2026-10-17"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "47125380d6616b25",
@@ -555503,7 +557711,7 @@
    "postedAt": "2026-10-14T20:32:31.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/software-engineer-net-woerden-346381",
    "firstSeen": "2026-10-15",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "96ffff7a9018830f",
@@ -555519,7 +557727,7 @@
    "postedAt": "2026-10-14T20:32:31.000Z",
    "url": "https://www.arbeitnow.nl/jobs/companies/ccs-connects/senior-projectmanager-woerden-253317",
    "firstSeen": "2026-10-15",
-   "lastSeen": "2026-12-03"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "26c3b8ff413fd838",
@@ -593855,7 +596063,7 @@
    "postedAt": "2026-10-12T13:20:10.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/xpertsone/teamleiter-im-finanzvertrieb-german-speaking-celle-276835",
    "firstSeen": "2026-10-13",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "1a6dc74466f4714a",
@@ -599135,7 +601343,7 @@
    "postedAt": "2026-10-12T08:00:45.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/senior-software-developer-fullstack-java-angular-nuremberg-251922",
    "firstSeen": "2026-10-12",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "5c7249c55d0d5d45",
@@ -599279,7 +601487,7 @@
    "postedAt": "2026-10-12T07:30:53.000Z",
    "url": "https://www.arbeitnow.com/jobs/companies/isento-gmbh/software-developer-fokus-secure-software-development-nuremberg-4898",
    "firstSeen": "2026-10-12",
-   "lastSeen": "2026-12-02"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "f7cb7fd25486c4a6",
@@ -625087,7 +627295,7 @@
    "postedAt": "2026-06-30T00:00:00.000Z",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003308248-S",
    "firstSeen": "2026-10-11",
-   "lastSeen": "2026-12-05"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "0b994ca01b2dfb49",
@@ -625551,7 +627759,7 @@
    "postedAt": "2025-10-17T00:00:00.000Z",
    "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/18088-k60163.1095-S",
    "firstSeen": "2026-10-11",
-   "lastSeen": "2026-11-24"
+   "lastSeen": "2026-12-07"
   },
   {
    "id": "192e9a52ba8041e4",
@@ -628540,6 +630748,50 @@
     "jobicy": {
      "status": "ok",
      "received": 324,
+     "added": 19
+    },
+    "adzuna": {
+     "status": "skipped",
+     "reason": "sin clave"
+    },
+    "jooble": {
+     "status": "skipped",
+     "reason": "sin clave"
+    }
+   }
+  },
+  {
+   "at": "2026-12-07T16:25:38.146Z",
+   "day": "2026-12-07",
+   "sources": {
+    "bundesagentur": {
+     "status": "ok",
+     "received": 248,
+     "added": 2
+    },
+    "arbeitnow": {
+     "status": "ok",
+     "received": 1500,
+     "added": 105
+    },
+    "himalayas": {
+     "status": "ok",
+     "received": 100,
+     "added": 0
+    },
+    "remotive": {
+     "status": "ok",
+     "received": 28,
+     "added": 0
+    },
+    "remoteok": {
+     "status": "ok",
+     "received": 100,
+     "added": 12
+    },
+    "jobicy": {
+     "status": "ok",
+     "received": 321,
      "added": 19
     },
     "adzuna": {
